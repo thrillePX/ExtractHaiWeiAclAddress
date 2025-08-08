@@ -1,0 +1,10 @@
+ rule 20 permit tcp destination 218.92.134.224 0.0.0.31 destination-port range 60000 65000
+ rule 25 permit tcp destination 222.188.6.0 0.0.0.255 destination-port range 60000 65000
+ rule 30 permit tcp destination 218.92.134.128 0.0.0.31 destination-port range 60000 65000
+ rule 35 permit tcp destination 114.236.137.128 0.0.0.31 destination-port range 60000 65000
+ rule 40 permit tcp destination 114.236.137.160 0.0.0.31 destination-port range 60000 65000
+ rule 45 permit tcp destination 218.92.128.128 0.0.0.127 destination-port range 60000 65000
+ rule 50 permit tcp destination 218.92.147.0 0.0.0.127 destination-port range 60000 65000
+ rule 55 permit tcp destination 218.92.225.192 0.0.0.63 destination-port range 60000 65000
+ rule 60 permit tcp destination 218.92.221.0 0.0.0.255 destination-port range 60000 65000
+ rule 65 permit tcp destination 58.223.209.64 0.0.0.63 destination-port range 60000 65000
